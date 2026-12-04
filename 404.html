@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена — ОПТСЕРВИС</title>
+    <meta name="description" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания, 2500+ торговых точек, собственные склады и транспорт.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#0F6FA8">
+
+  
+    <meta property="og:site_name" content="ОПТСЕРВИС">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Страница не найдена — ОПТСЕРВИС">
+    <meta property="og:description" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания. 35 лет на рынке, 2500+ торговых точек, собственные склады и транспорт.">
+    <meta property="og:image" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1197">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания">
+    <meta property="og:url" content="https://optservisrnd.ru/404.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Страница не найдена — ОПТСЕРВИС">
+    <meta name="twitter:description" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания. 35 лет на рынке, 2500+ торговых точек.">
+    <meta name="twitter:image" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            color: #1a1a2e; line-height: 1.6;
+            min-height: 100vh; display: flex; align-items: center; justify-content: center;
+            background: #F0F8FC; text-align: center; padding: 24px;
+        }
+        .container { max-width: 560px; }
+        .logo {
+            display: inline-flex; align-items: center; gap: 12px;
+            margin-bottom: 24px; text-decoration: none; color: inherit;
+        }
+        .logo-svg svg { width: 52px; height: 52px; display: block; }
+        .logo-text-block { display: flex; flex-direction: column; text-align: left; }
+        .logo-text {
+            font-size: 24px; font-weight: 800; letter-spacing: 1px;
+            line-height: 1.1; color: #0F6FA8;
+        }
+        .logo-sub {
+            font-size: 12px; font-weight: 500; letter-spacing: 0.5px;
+            color: #6b7280; text-transform: lowercase;
+        }
+        .code {
+            font-size: clamp(72px, 18vw, 140px); font-weight: 800; line-height: 1;
+            color: #0F6FA8; letter-spacing: 4px;
+        }
+        h1 { font-size: clamp(20px, 4vw, 28px); margin: 16px 0 8px; }
+        p { color: #6b7280; font-size: 16px; margin-bottom: 28px; }
+        .btn {
+            display: inline-block; padding: 14px 36px; border-radius: 12px;
+            background: #0F6FA8; color: #fff; text-decoration: none;
+            font-size: 16px; font-weight: 600; transition: background 0.2s;
+        }
+        .btn:hover { background: #0A5378; }
+        @media (prefers-reduced-motion: no-preference) {
+            .container { animation: fadeIn 0.6s ease both; }
+            @keyframes fadeIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" data-home class="logo" aria-label="ОПТСЕРВИС — дистрибуция и логистика, на главную">
+            <div class="logo-svg">
+                <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <rect x="37" y="7" width="26" height="26" transform="rotate(45 50 20)" fill="#0F6FA8"/>
+                    <rect x="67" y="37" width="26" height="26" transform="rotate(45 80 50)" fill="#0F6FA8"/>
+                    <rect x="37" y="67" width="26" height="26" transform="rotate(45 50 80)" fill="#0F6FA8"/>
+                    <rect x="7" y="37" width="26" height="26" transform="rotate(45 20 50)" fill="#0F6FA8"/>
+                </svg>
+            </div>
+            <div class="logo-text-block">
+                <span class="logo-text">ОПТСЕРВИС</span>
+                <span class="logo-sub">дистрибуция и логистика</span>
+            </div>
+        </a>
+        <div class="code">404</div>
+        <h1>Страница не найдена</h1>
+        <p>Возможно, страница была перемещена или удалена. Проверьте адрес или вернитесь на главную.</p>
+        <a href="/" data-home class="btn">На главную</a>
+    </div>
+    <script>
+        (function () {
+            if (location.protocol !== 'file:') return;
+            var links = document.querySelectorAll('a[data-home]');
+            for (var i = 0; i < links.length; i++) {
+                links[i].setAttribute('href', 'index.html');
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+    "name": "ОПТСЕРВИС — дистрибуция и логистика продуктов питания",
+    "short_name": "ОПТСЕРВИС",
+    "description": "ОПТСЕРВИС — 35 лет на рынке дистрибуции и логистики продуктов питания. 2500+ торговых точек в Ростове-на-Дону и новых регионах.",
+    "lang": "ru",
+    "start_url": "/",
+    "scope": "/",
+    "display": "browser",
+    "background_color": "#ffffff",
+    "theme_color": "#0F6FA8",
+    "icons": [
+        {
+            "src": "/img/icons/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/img/icons/maskable_icon_x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/img/icons/maskable_icon_x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/img/icons/maskable_icon_x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

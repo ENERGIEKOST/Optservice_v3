@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ОПТСЕРВИС — дистрибуция и логистика продуктов питания</title>
+    <meta name="description" content="ОПТСЕРВИС — 35 лет на рынке дистрибуции и логистики продуктов питания. 2500+ торговых точек в Ростове-на-Дону и новых регионах.">
+    <meta name="keywords" content="оптсервис, дистрибуция продуктов питания, логистика продуктов питания, оптовые поставки, Ростов-на-Дону, складская логистика, дистрибьютор">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0F6FA8">
+    
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/icons/android-chrome-192x192.png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <!-- Плитка Windows -->
+    <meta name="msapplication-TileColor" content="#0F6FA8">
+    <meta name="msapplication-TileImage" content="img/icons/mstile-150x150.png">
+
+    <link rel="canonical" href="https://optservisrnd.ru/">
+   
+    <link rel="preload" as="image" href="img/car/truck.webp" type="image/webp" fetchpriority="high" media="(min-width: 1025px)">
+    <!-- Предзагружаем только шрифты первого экрана: 400 / 600 / 800-->
+         
+    <link rel="preload" as="font" href="fonts/OpenSans-Regular.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="fonts/OpenSans-SemiBold.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="fonts/OpenSans-ExtraBold.woff2" type="font/woff2" crossorigin>
+    <meta property="og:site_name" content="ОПТСЕРВИС">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания">
+    <meta property="og:description" content="ОПТСЕРВИС — 35 лет на рынке. 2500+ торговых точек. Собственные склады и транспорт.">
+    <meta property="og:image" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1197">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания">
+    <meta property="og:url" content="https://optservisrnd.ru/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ОПТСЕРВИС — дистрибуция и логистика продуктов питания">
+    <meta name="twitter:description" content="35 лет на рынке. 2500+ торговых точек. Собственные склады и транспорт.">
+    <meta name="twitter:image" content="https://optservisrnd.ru/img/icons/og-cover.jpg">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ОПТСЕРВИС",
+        "legalName": "ООО «ОПТСЕРВИС»",
+        "taxID": "6154152808",
+        "description": "Дистрибуция и логистика продуктов питания",
+        "foundingDate": "1991",
+        "url": "https://optservisrnd.ru/",
+        "logo": "https://optservisrnd.ru/img/icons/maskable_icon_x512.png",
+        "telephone": "+7 (863) 307-51-00",
+        "email": "3100347@mail.ru",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Таганрогская, 181",
+            "addressLocality": "Ростов-на-Дону",
+            "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+7 (863) 307-51-00",
+            "contactType": "customer service",
+            "areaServed": "RU",
+            "availableLanguage": "Russian"
+        }
+    }
+    </script>
+
+    <script>
+        try { if (localStorage.getItem('cookieAccepted')) document.documentElement.classList.add('cookie-accepted'); } catch (e) { /* приватный режим */ }
+    </script>
+    <script>
+        // Якорь #hero ставил логотип. При перезагрузке браузер снова прокручивал
+        // страницу к hero — на адаптиве бейдж «Работаем с 1991 года» «прилипал»
+        // к шапке. Убираем устаревший якорь из адреса до первой прокрутки.
+        try {
+            if (location.hash === '#hero') {
+                history.replaceState(null, '', location.pathname + location.search);
+            }
+        } catch (e) { /* file:// и очень старые браузеры */ }
+    </script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <noscript>
+        <!-- Без JS scroll-reveal не запустится: показываем весь контент сразу -->
+        <style>
+            .cta-visual img { opacity: 1 !important; animation: none !important; }
+            .anim, .anim-left, .anim-right, .anim-scale { opacity: 1 !important; transform: none !important; }
+            .hero-stat-num, .stat-card .num, .branch-stat .v, .branch-extra .v, .r-pop, .lk-count { visibility: visible !important; }
+        </style>
+    </noscript>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Header -->
+<header>
+    <div class="header-inner">
+        <a href="#" class="logo" id="logoHome" aria-label="ОПТСЕРВИС — дистрибуция и логистика, на главную">
+            <div class="logo-svg">
+                <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <rect x="37" y="7" width="26" height="26" transform="rotate(45 50 20)" fill="#0F6FA8"/>
+                    <rect x="67" y="37" width="26" height="26" transform="rotate(45 80 50)" fill="#0F6FA8"/>
+                    <rect x="37" y="67" width="26" height="26" transform="rotate(45 50 80)" fill="#0F6FA8"/>
+                    <rect x="7" y="37" width="26" height="26" transform="rotate(45 20 50)" fill="#0F6FA8"/>
+                </svg>
+            </div>
+            <div class="logo-text-block">
+                <span class="logo-text">ОПТСЕРВИС</span>
+                <span class="logo-sub">дистрибуция и логистика</span>
+            </div>
+        </a>
+        <nav aria-label="Основное меню сайта">
+            <ul>
+                <li><a href="#about">О компании</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#branches">Филиал</a></li>
+                <li><a href="#channels">Каналы сбыта</a></li>
+                <li><a href="#partners">Партнёры</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+        <a href="tel:+78633075100" class="header-phone" aria-label="Позвонить: +7 (863) 307-51-00">
+            <span class="header-phone-text">+7 (863) 307-51-00</span>
+            <span class="header-phone-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+            </span>
+        </a>
+        <a href="#contacts" class="header-cta-btn">Оставить заявку</a>
+        <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#about">О компании</a>
+        <a href="#services">Услуги</a>
+        <a href="#branches">Филиал</a>
+        <a href="#channels">Каналы сбыта</a>
+        <a href="#partners">Партнёры</a>
+        <a href="#contacts">Контакты</a>
+        <a href="tel:+78633075100" style="color: var(--primary); font-weight: 700;">+7 (863) 307-51-00</a>
+        <div class="mobile-nav-schedule">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>Пн–Пт: с 9:00 до 18:00</span>
+        </div>
+        <a href="#contacts" class="mobile-cta-btn">Оставить заявку</a>
+    </div>
+</header>
+
+<main role="main">
+
+<!-- Hero -->
+<section class="hero" id="hero">
+    <!-- Грузовик — фон за текстом; на адаптиве подложено затемнение -->
+    <div class="hero-truck">
+        <!-- loading="lazy" не используем: это изображение первого экрана (LCP) -->
+        <img src="img/car/truck.webp" alt="Грузовик ОПТСЕРВИС" class="truck-img" width="1280" height="700" fetchpriority="high" decoding="async" />
+    </div>
+    <div class="hero-wrapper">
+        <div class="hero-content">
+            <div class="hero-tag fade-in">Работаем с 1991 года</div>
+            <h1 class="fade-in delay-1">Дистрибуция и логистика <span class="accent">продуктов питания</span> под ключ</h1>
+            <p class="fade-in delay-2">ООО «ОПТСЕРВИС» — надёжный партнёр для дистрибуции и логистических услуг на территории РФ. Современные склады, собственный транспорт, 2500+ торговых точек.</p>
+            <div class="hero-buttons fade-in delay-3">
+                <a href="#contacts" class="btn btn-primary">Связаться с нами</a>
+                <a href="#services" class="btn btn-outline">Наши услуги</a>
+            </div>
+            <div class="hero-stats fade-in delay-4">
+                <div class="hero-stat">
+                    <div class="hero-stat-num" data-count="35" data-suffix="+">35+</div>
+                    <div class="hero-stat-label">лет на рынке</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num" data-count="2500" data-suffix="+">2500+</div>
+                    <div class="hero-stat-label">торговых точек</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num" data-count="1500" data-suffix=" м²">1500 м²</div>
+                    <div class="hero-stat-label">складские площади</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num" data-count="28" data-suffix="+">28+</div>
+                    <div class="hero-stat-label">единиц техники</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" aria-labelledby="about-title">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text anim-left">
+                <div class="section-tag">О компании</div>
+                <h2 class="section-title" id="about-title">Удобный помощник для производителей и торговых сетей</h2>
+                <p>ООО «ОПТСЕРВИС» предлагает современные логистические и дистрибьюторские услуги, выступая надёжным партнёром между производителем продуктов питания и розничным и оптовым покупателем.</p>
+                <p>Наши сотрудники знают способы увеличения ваших продаж и умеют работать оперативно.</p>
+                <ul class="about-checklist">
+                    <li>Выбирают лучших производителей для комфортного и выгодного сотрудничества</li>
+                   <!-- <li>Территориально мы находимся в Ростове-на-Дону</li>-->
+                    <li>Тщательно следят за условиями хранения и транспортировки продуктов</li>
+                    <li>Имеют большой опыт работы с холодом и доставкой краткосрочных продуктов</li>
+                    <li>Обслуживают более 2500 торговых точек по региону</li>
+                </ul>
+            </div>
+            <div class="stats-grid anim-right">
+                <div class="stat-card">
+                    <div class="num" data-count="1991" data-suffix="" data-static>1991</div>
+                    <div class="label">год основания</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num" data-count="2500" data-suffix="+">2500+</div>
+                    <div class="label">торговых точек</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num" data-count="44" data-suffix="">44</div>
+                    <div class="label">специалиста в команде</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num" data-count="1500" data-suffix=" м²">1500 м²</div>
+                    <div class="label">складские мощности</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num" data-count="28" data-suffix="+">28+</div>
+                    <div class="label">единиц транспорта</div>
+                </div>
+                <div class="stat-card">
+                    <div class="num" data-count="33" data-suffix="">33</div>
+                    <div class="label">торговых представителя</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="services-bg" id="services" aria-labelledby="services-title">
+    <div class="container">
+        <div class="section-tag anim">Направления деятельности</div>
+        <h2 class="section-title anim" id="services-title">Два ключевых направления</h2>
+        <p class="section-subtitle anim">Полный цикл — от хранения на складе до полки в магазине</p>
+        <div class="services-grid">
+            <div class="service-card anim-left">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                        <line x1="12" y1="22.08" x2="12" y2="12"/>
+                    </svg>
+                </div>
+                <h3>Логистические услуги</h3>
+                <p>Экономьте на логистике и увеличивайте рынок сбыта. Предлагаем услуги по хранению продуктов питания на оборудованных складах и доставку по торговым точкам нашим транспортом в оговорённые сроки.</p>
+                <ul>
+                    <li>Хранение на оборудованных складах</li>
+                    <li>Доставка собственным транспортом</li>
+                    <li>Ежедневное обслуживание маршрутов</li>
+                    <li>Не нужны личные логисты и операторы</li>
+                    <li>Развитая система логистики</li>
+                </ul>
+            </div>
+            <div class="service-card anim-right">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                </div>
+                <h3>Дистрибьюторский сервис</h3>
+                <p>Реализовывайте продукцию оптом! ОПТСЕРВИС имеет развитый дистрибьюторский центр и склады для реализации продукции в больших количествах по нашей клиентской базе.</p>
+                <ul>
+                    <li>Оптовые закупки у производителей</li>
+                    <li>Прямые продажи на выгодных условиях</li>
+                    <li>Контроль условий хранения и перевозки</li>
+                    <li>Доставка по сетевым и локальным точкам</li>
+                    <li>Расширение рынка сбыта</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Branch -->
+<section id="branches" aria-labelledby="branches-title">
+    <div class="container">
+        <div class="section-tag anim">Филиал</div>
+        <h2 class="section-title anim" id="branches-title">Наш филиал в Ростове-на-Дону</h2>
+        <p class="section-subtitle anim">Офис, оборудованный склад и собственный автопарк — всё в одном месте</p>
+        
+        <div class="branch-grid">
+            <!-- Информация и статистика -->
+            <div class="branch-card anim-left">
+                <div class="branch-header">
+                    <div class="branch-header-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 21h18"/>
+                            <path d="M5 21V7l8-4v18"/>
+                            <path d="M19 21V11l-6-4"/>
+                            <path d="M9 9v.01"/>
+                            <path d="M9 12v.01"/>
+                            <path d="M9 15v.01"/>
+                            <path d="M9 18v.01"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Мы находимся в <br>г. Ростове-на-Дону</h3>
+                        <div class="branch-addresses">
+                            <p class="branch-address">
+                                <span class="branch-addr-label">Основное предприятие</span>
+                                <a class="contact-addr-link" href="https://yandex.ru/maps/-/CXw55EIG" target="_blank" rel="noopener noreferrer" title="Открыть на Яндекс.Картах">г. Ростов-на-Дону, ул. Таганрогская, 181</a>
+                            </p>
+                            <p class="branch-address">
+                                <span class="branch-addr-label">Дополнительный офис</span>
+                                <a class="contact-addr-link" href="https://yandex.ru/maps/-/CXwBAM~e" target="_blank" rel="noopener noreferrer" title="Открыть на Яндекс.Картах">г. Таганрог, ул. Пархоменко, 22</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="branch-stats">
+                    <div class="branch-stat">
+                        <div class="v" data-count="200" data-suffix=" м²">200 м²</div>
+                        <div class="l">Офис</div>
+                    </div>
+                    <div class="branch-stat">
+                        <div class="v" data-count="1500" data-suffix=" м²">1500 м²</div>
+                        <div class="l">Склад</div>
+                    </div>
+                    <div class="branch-stat">
+                        <div class="v" data-count="44" data-suffix="">44</div>
+                        <div class="l">Специалиста</div>
+                    </div>
+                    <div class="branch-stat">
+                        <div class="v" data-count="28" data-suffix="+">28+</div>
+                        <div class="l">Единиц техники</div>
+                    </div>
+                </div>
+                <div class="branch-extra">
+                    <div class="v" data-count="2500" data-suffix="+">2500+</div>
+                    <div class="l">торговых точек обслуживаем</div>
+                </div>
+            </div>
+
+            <!-- Яндекс.Карта -->
+            <div class="branch-map-wrapper anim-right">
+                <!-- Заглушка: iframe карты грузится только по клику (PageSpeed) -->
+                <div class="map-facade" id="mapFacade" data-map-src="https://yandex.ru/map-widget/v1/?ll=39.631721%2C47.258932&z=16&pt=39.631721,47.258932,pm2rdm">
+                    <!-- Переключатель офисов: меняет точку на карте и адрес в карточке -->
+                    <div class="map-facade-tabs" role="tablist" aria-label="Выбор офиса на карте">
+                        <button type="button" class="map-facade-tab is-active" role="tab" aria-selected="true"
+                            data-map-src="https://yandex.ru/map-widget/v1/?ll=39.631721%2C47.258932&z=16&pt=39.631721,47.258932,pm2rdm"
+                            data-title="Офис на ул. Таганрогской, 181"
+                            data-addr="г. Ростов-на-Дону · Пн–Пт, 09:00–18:00"
+                            data-link="https://yandex.ru/maps/-/CXw55EIG">Ростов-на-Дону</button>
+                        <button type="button" class="map-facade-tab" role="tab" aria-selected="false"
+                            data-map-src="https://yandex.ru/map-widget/v1/?ll=38.872375%2C47.215119&z=16&pt=38.872375,47.215119,pm2rdm"
+                            data-title="Офис на ул. Пархоменко, 22"
+                            data-addr="г. Таганрог · Пн–Пт, 09:00–18:00"
+                            data-link="https://yandex.ru/maps/-/CXwBAM~e">Таганрог</button>
+                    </div>
+                    <div class="map-facade-card">
+                        <span class="map-facade-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </span>
+                        <span class="map-facade-title" id="mapFacadeTitle">Офис на ул. Таганрогской, 181</span>
+                        <span class="map-facade-addr" id="mapFacadeAddr">г. Ростов-на-Дону · Пн–Пт, 09:00–18:00</span>
+                        <button type="button" class="map-facade-btn" id="mapFacadeBtn">Показать карту</button>
+                        <a class="map-facade-link" id="mapFacadeLink" href="https://yandex.ru/maps/-/CXw55EIG" target="_blank" rel="noopener noreferrer">Открыть в Яндекс.Картах</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Channels (5 направлений) -->
+<section class="channels-bg" id="channels" aria-labelledby="channels-title">
+    <div class="container">
+        <div class="section-tag anim">Каналы сбыта</div>
+        <h2 class="section-title anim" id="channels-title">Пять ключевых каналов реализации</h2>
+        <p class="section-subtitle anim">Обеспечиваем поставки во все сегменты рынка — от федеральных гигантов до локального рынка</p>
+
+        <div class="channels-carousel anim" data-channels>
+            <div class="channels-grid" data-channels-track>
+            <!-- 1. Федеральные сети -->
+            <div class="channel-card">
+                <div class="channel-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18"/>
+                        <path d="M5 21V7l8-4v18"/>
+                        <path d="M19 21V11l-6-4"/>
+                        <line x1="9" y1="9" x2="9" y2="9.01"/>
+                        <line x1="9" y1="12" x2="9" y2="12.01"/>
+                        <line x1="9" y1="15" x2="9" y2="15.01"/>
+                        <line x1="9" y1="18" x2="9" y2="18.01"/>
+                    </svg>
+                </div>
+                <h3>Федеральные сети (NKA)</h3>
+                <p>Прямые поставки на распределительные центры и в магазины федеральных сетей. Приёмка, хранение и доставка собственным транспортом — 28 единиц техники.</p>
+                <div class="ch-highlight">
+                    <span class="ch-tag">Магнит</span>
+                    <span class="ch-tag">Лента</span>
+                    <span class="ch-tag">Ашан</span>
+                    <span class="ch-tag">X5</span>
+                    <span class="ch-tag">Перекрёсток</span>
+                    <span class="ch-tag">Чижик</span>
+                </div>
+            </div>
+
+            <!-- 2. Локальные сети -->
+            <div class="channel-card">
+                <div class="channel-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </div>
+                <h3>Локальные сети</h3>
+                <p>8 локальных сетей и 235 торговых точек Ростовской области и юга России. Персональные условия и регулярные визиты 33 торговых представителей.</p>
+                <div class="ch-highlight">
+                    <span class="ch-tag">Апекс</span>
+                    <span class="ch-tag">БУМ</span>
+                    <span class="ch-tag">Главторг</span>
+                    <span class="ch-tag">Солнечный Круг</span>
+                    <span class="ch-tag">Ассорти</span>
+                    <span class="ch-tag">Добрыня</span>
+                    <span class="ch-tag">Тавровские Лавки</span>
+                    <span class="ch-tag">33 Курицы</span>
+                </div>
+            </div>
+
+            <!-- 3. ОПТ -->
+            <div class="channel-card">
+                <div class="channel-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                        <line x1="12" y1="22.08" x2="12" y2="12"/>
+                    </svg>
+                </div>
+                <h3>Оптовые базы (ОПТ)</h3>
+                <p>Крупный опт от 1 тонны для оптовых баз и дистрибьюторов. Гибкая система скидок, отгрузка со склада 1500 м² в Ростове-на-Дону и доставка по югу России.</p>
+                <div class="ch-highlight">
+                    <span class="ch-tag">Крупный опт от 1 тонны</span>
+                </div>
+            </div>
+
+            <!-- 4. HoReCa -->
+            <div class="channel-card">
+                <div class="channel-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18"/>
+                        <path d="M4 21V10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v11"/>
+                        <path d="M12 8v13"/>
+                        <path d="M8 8V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v5"/>
+                    </svg>
+                </div>
+                <h3>HoReCa</h3>
+                <p>Поставки для ресторанов, кафе, гостиниц и столовых. Строгий контроль сроков и температурных режимов, доставка собственным транспортом.</p>
+                <div class="ch-highlight">
+                    <span class="ch-tag">Регулярные поставки для общепита</span>
+                </div>
+            </div>
+
+            <!-- 5. Традиционная розница -->
+            <div class="channel-card">
+                <div class="channel-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                </div>
+                <h3>Традиционная розница</h3>
+                <p>33 торговых представителя ежедневно обслуживают магазины «у дома» и несетевую розницу — более 2500 торговых точек по региону.</p>
+                <div class="ch-highlight">
+                    <span class="ch-tag">2500+ торговых точек</span>
+                </div>
+            </div>
+
+            </div>
+            <div class="channels-nav">
+                <button type="button" class="channels-btn" data-channels-prev aria-label="Предыдущий канал" disabled>
+                    <svg class="channels-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6"/></svg>
+                    <span class="channels-btn-text">Назад</span>
+                </button>
+                <button type="button" class="channels-btn" data-channels-next aria-label="Следующий канал">
+                    <svg class="channels-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6"/></svg>
+                    <span class="channels-btn-text">Далее</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Local networks -->
+<section id="local-networks" class="partners-bg" aria-labelledby="local-title">
+    <div class="container">
+        <div class="section-tag anim">Локальные сети Ростовской области</div>
+        <h2 class="section-title anim" id="local-title">Партнёрство с локальными сетями</h2>
+        <p class="section-subtitle anim">Работаем с локальными продуктовыми сетями Ростовской области — 8 сетей, 235 торговых точек.</p>
+        <div class="lk-grid">
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/bum.webp" alt="БУМ" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="33" data-suffix=" точки">33 точки</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/assorti-produkt.webp" alt="Ассорти" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="5" data-suffix=" точек">5 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/apeks.webp" alt="Апекс" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="16" data-suffix=" точек">16 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/glavtorg.webp" alt="Главторг" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="28" data-suffix=" точек">28 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/solnenchyy-krug.webp" alt="Солнечный Круг" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="12" data-suffix=" точек">12 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/dobrynya.webp" alt="Добрыня" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="8" data-suffix=" точек">8 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/tavr.webp" alt="Тавровские Лавки" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="66" data-suffix=" точек">66 точек</div>
+            </div>
+            <div class="lk-card anim-scale">
+                <div class="lk-logo-wrap"><img src="img/lk/kuritsy.webp" alt="33 Курицы" loading="lazy" decoding="async" width="200" height="130"></div>
+                <div class="lk-count" data-count="67" data-suffix=" точек">67 точек</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- New regions (Interactive Map) -->
+<section id="regions" aria-labelledby="regions-title" class="regions-map-bg">
+    <div class="container">
+        <div class="section-tag anim">Новые территории</div>
+        <h2 class="section-title anim" id="regions-title">Расширяем географию присутствия</h2>
+        <p class="section-subtitle anim">Выберите регион на карте или в списке справа</p>
+        
+        <div class="interactive-map-layout">
+            <!-- Карта -->
+            <div class="map-wrapper anim-left">
+                <!-- Шапка панели -->
+                <div class="map-panel-head">
+                    <span class="map-panel-title">
+                        <span class="map-panel-dot" aria-hidden="true"></span>
+                        География присутствия
+                    </span>
+                    <span class="map-panel-count">4 региона</span>
+                </div>
+                <div id="map-container">
+                    <!-- Карта 4 регионов: контуры и подписи строит js/map.js -->
+                    <svg id="map-svg" viewBox="0 0 1100 784.5" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Карта регионов присутствия: ЛНР, ДНР, Запорожская и Херсонская области">
+                        <title>География присутствия ОПТСЕРВИС</title>
+                        <g id="regions-layer">
+                            <g class="map-region-group active" data-id="lpr" tabindex="0" role="button" aria-label="Луганская Народная Республика" title="Луганская Народная Республика"></g>
+                            <g class="map-region-group" data-id="dpr" tabindex="0" role="button" aria-label="Донецкая Народная Республика" title="Донецкая Народная Республика"></g>
+                            <g class="map-region-group" data-id="zap" tabindex="0" role="button" aria-label="Запорожская область" title="Запорожская область"></g>
+                            <g class="map-region-group" data-id="kher" tabindex="0" role="button" aria-label="Херсонская область" title="Херсонская область"></g>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Карточки регионов -->
+            <div class="regions-controls anim-right">
+                <div class="region-control-card active" data-id="lpr" data-num="1" tabindex="0" role="button" aria-pressed="true" title="Луганская Народная Республика">
+                    <div class="rcc-head">
+                        <span class="rcc-num" aria-hidden="true">1</span>
+                        <div class="rcc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="r-name">Луганская Народная Республика</div>
+                    </div>
+                    <div class="r-pop">2,2 млн <span>человек</span></div>
+                </div>
+                <div class="region-control-card" data-id="dpr" data-num="2" tabindex="0" role="button" aria-pressed="false" title="Донецкая Народная Республика">
+                    <div class="rcc-head">
+                        <span class="rcc-num" aria-hidden="true">2</span>
+                        <div class="rcc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="r-name">Донецкая Народная Республика</div>
+                    </div>
+                    <div class="r-pop">4 млн <span>человек</span></div>
+                </div>
+                <div class="region-control-card" data-id="zap" data-num="3" tabindex="0" role="button" aria-pressed="false" title="Запорожская область">
+                    <div class="rcc-head">
+                        <span class="rcc-num" aria-hidden="true">3</span>
+                        <div class="rcc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="r-name">Запорожская область</div>
+                    </div>
+                    <div class="r-pop">1,6 млн <span>человек</span></div>
+                </div>
+                <div class="region-control-card" data-id="kher" data-num="4" tabindex="0" role="button" aria-pressed="false" title="Херсонская область">
+                    <div class="rcc-head">
+                        <span class="rcc-num" aria-hidden="true">4</span>
+                        <div class="rcc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="r-name">Херсонская область</div>
+                    </div>
+                    <div class="r-pop">1 млн <span>человек</span></div>
+                </div>
+            </div>
+
+            <div class="regions-nav">
+                <button type="button" class="regions-arrow" id="regionsPrev" aria-label="Предыдущий регион" disabled>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button type="button" class="regions-arrow" id="regionsNext" aria-label="Следующий регион">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Partners -->
+<section class="partners-bg" id="partners" aria-labelledby="partners-title">
+    <div class="container">
+        <div class="section-tag anim">Партнёры</div>
+        <h2 class="section-title anim" id="partners-title">Производители — наши партнёры</h2>
+        <p class="section-subtitle anim">Более 20 известных брендов доверяют нам дистрибуцию своей продукции</p>
+        
+                                        <div class="partners-grid">
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/wbd.webp" alt="Вимм-Билль-Данн" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FKYiX7Gosk2jdQG3WxBrhovljWtWsR2ExIwaz7a6xi0AHTcuLNYDpvQ40gyfvCQR9q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=russian-sea.pdf"><img src="img/logo-food/russian-sea.webp" alt="Русское Море" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/santa-bremor.webp" alt="Санта Бремор" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FbTVKDPDMV8CeQft59AH0AI8zSACE5rKRmA8XnA9nTYeAZuxOfSZZiisZ0eseiErUq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=doshirak.pdf"><img src="img/logo-food/doshirak.webp" alt="Doshirak" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FeOmbhrBcdZWropgYBlRqnlS8bYShqFzos0F7fTYnwvufQvLpACHQwfWbRYyFLzxvq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=saturn.pdf"><img src="img/logo-food/saturn.webp" alt="Сатурн" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/molochnaya-legenda.webp" alt="Молочная Легенда" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/president.webp" alt="Président" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FGwLodCFQzRcUUHmfZ5cP6LUlBnWR1h7rLm57StH6KbspUVtLZzRELuIsSVDA8QTiq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=parmalat.pdf"><img src="img/logo-food/parmalat.webp" alt="Parmalat" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fg7Eleel7q2c1TBDV8Styc5liLxr7YFFaV3dYi2LRU7aXEq0vaUDJdPEHmzK96VlNq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=pripravych.pdf"><img src="img/logo-food/pripravych.webp" alt="Приправыч" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/alye-parusa.webp" alt="Алые Паруса" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card anim-scale"><img src="img/logo-food/znatok.webp" alt="Знаток" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/rublevskiy.webp" alt="Рублёвский" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/ostankino.webp" alt="Останкино" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/ofi.webp" alt="ofi · Органик-Фудс" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FHtggNROfHLnmXx7Q%2FEkkVxr9TE4wwnrtYMjK4f%2FfAIZbKjKnyYqr0358cXp12To7q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=radionov.pdf"><img src="img/logo-food/radionovskie.webp" alt="Радионовские сыроварни" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FxmAVThs21C6gqeHVf%2BOq1lKvGwVAlM3kalUNb8wJw5aMVzcdHxhfUiHjKANZU4v5q%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=luchshiy-produkt.pdf"><img src="img/logo-food/luchshiy-produkt.webp" alt="Лучший продукт" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/7utra.webp" alt="7 утра" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2FtvHvN2SN7yISmqjqHjWYaiBlpsgFEuXO2Ts0XxQ%2FLeakcj4pn66OSV4DEXIHRGQBq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=spk.pdf"><img src="img/logo-food/spk.webp" alt="СПК" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/dmitrovskaya.webp" alt="Дмитровская МЖФ" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/chezari.webp" alt="Сыры Чезари" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/smolyanin.webp" alt="Сытный Смолянин" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/starodvorskie.webp" alt="Стародворские колбасы" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/yasinovatyy.webp" alt="АК Ясиноватский" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/nashe-utro.webp" alt="Наше Утро" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/burenkin-lug.webp" alt="Буренкин Луг" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/donzasol.webp" alt="ДонЗасолПРОМ" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/import.webp" alt="Импорт" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/milk-market.webp" alt="Милк-Маркет" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/kmz.webp" alt="КМЗ" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/belyy-gorod.webp" alt="Белый Город" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/rzps.webp" alt="РЗПС — Ростовский завод плавленых сыров" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/gaspar.webp" alt="Gaspar" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fgn5G%2BWJGc7aLrBOYOH%2F59KDGX67poqOWhCtPbfL2HksYTLEOT3pAt1eiv0Vcv6fYq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=ckc.pdf"><img src="img/logo-food/sks.webp" alt="СКС" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner" data-file="https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fbb9dKYFxwKV5AAF8g6eY6mVL%2FbwE3SMT4x81jU8Asgn89a%2B6RlL%2BkfP7awYhfBBwq%2FJ6bpmRyOJonT3VoXnDag%3D%3D&name=jarkoff.pdf"><img src="img/logo-food/zharkoff.webp" alt="Жаркоff" loading="lazy" decoding="async" width="160" height="90"></div>
+            <div class="partner-logo-card hidden-partner"><img src="img/logo-food/foodmaster.webp" alt="Food Master" loading="lazy" decoding="async" width="160" height="90"></div>
+
+            <!-- Кнопка «Показать всех» -->
+            <div class="partner-logo-card anim-scale show-all-btn" id="showAllPartners" role="button" tabindex="0" aria-expanded="false">
+                <div class="show-all-content">
+                    <svg class="show-all-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    <span class="show-all-text">Посмотреть всех партнёров</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3 class="section-title anim">Федеральные сети — клиенты</h3>
+            <div class="partners-grid">
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/auchan.webp" alt="Ашан" loading="lazy" decoding="async" width="160" height="90"></div>
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/lenta.webp" alt="Лента" loading="lazy" decoding="async" width="160" height="90"></div>
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/magnet.webp" alt="Магнит" loading="lazy" decoding="async" width="160" height="90"></div>
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/perekrestok.webp" alt="Перекрёсток" loading="lazy" decoding="async" width="160" height="90"></div>
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/chizhik.webp" alt="Чижик" loading="lazy" decoding="async" width="160" height="90"></div>
+                <div class="partner-logo-card anim-scale"><img src="img/federal-chain/pyaterochka.webp" alt="Пятёрочка" loading="lazy" decoding="async" width="160" height="90"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <!-- Погрузчик — фоновый слой за текстом на всех устройствах -->
+    <div class="cta-visual">
+        <img src="img/car/loader.webp" alt="Погрузчик ОПТСЕРВИС с паллетой продукции" width="1153" height="896" loading="lazy" decoding="async">
+    </div>
+    <div class="cta-inner">
+        <div class="cta-content anim">
+            <h2>Рассматриваем новых партнёров для взаимовыгодного сотрудничества</h2>
+            <p>Производители продуктов питания, торговые сети и организации — приглашаем к сотрудничеству!</p>
+            <a href="#contacts" class="btn btn-primary">Стать партнёром</a>
+        </div>
+    </div>
+</section>
+
+<!-- Contacts (STRICT DESIGN) -->
+<section id="contacts" aria-labelledby="contacts-title">
+    <div class="container">
+        <div class="section-tag anim">Контакты</div>
+        <h2 class="section-title anim" id="contacts-title">Свяжитесь с нами</h2>
+        <div class="contacts-grid contacts-grid--no-form">
+            <div class="contact-info anim-left">
+                <div class="contact-block-title">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="4" y="3" width="16" height="18" rx="2"/>
+                        <path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>
+                    </svg>
+                    Офис
+                </div>
+
+                <!-- Общие контакты -->
+                <div class="main-contacts-list">
+                    <div class="main-contact-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Общий / Городской</h3>
+                            <a href="tel:+78633075100">+7 (863) 307-51-00</a>
+                        </div>
+                    </div>
+                    
+                    <div class="main-contact-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>E-mail</h3>
+                            <a href="mailto:3100347@mail.ru">3100347@mail.ru</a>
+                        </div>
+                    </div>
+
+                    <div class="main-contact-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>График работы</h3>
+                            <p>Пн–Пт: с 9:00 до 18:00</p>
+                        </div>
+                    </div>
+
+                    <div class="main-contact-item">
+                        <div class="ci-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Адрес филиала</h3>
+                            <p><a class="contact-addr-link" href="https://yandex.ru/maps/-/CXw55EIG" target="_blank" rel="noopener noreferrer" title="Открыть на Яндекс.Картах">г. Ростов-на-Дону, ул. Таганрогская, 181</a></p>
+                            <p class="contact-addr-extra">Дополнительный офис: <a class="contact-addr-link" href="https://yandex.ru/maps/-/CXwBAM~e" target="_blank" rel="noopener noreferrer" title="Открыть на Яндекс.Картах">г. Таганрог, ул. Пархоменко, 22</a></p>
+                            <a class="contact-req-link" href="#" onclick="openLegal('requisites');return false;">Реквизиты организации</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отдел продаж -->
+            <div class="sales-team-card anim-right">
+                    <div class="sales-team-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        Отдел продаж
+                    </div>
+
+                    <div class="managers-list">
+                    <!-- Менеджер: начальник отдела -->
+                    <div class="manager-card">
+                        <div class="manager-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            </svg>
+                        </div>
+                        <div class="manager-info">
+                            <span class="manager-role">Начальник отдела</span>
+                            <span class="manager-name">Александр Клименко</span>
+                            <a class="manager-phone" href="tel:+79885473876">+7 (988) 547-38-76</a>
+                        </div>
+                        <div class="manager-msgr">
+                            <a href="tel:+79885473876" class="manager-msg manager-msg-call" aria-label="Позвонить — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                            <a href="https://wa.me/qr/SKJ65VAGOY22J1" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            </a>
+                            <a href="https://max.ru/u/f9LHodD0cOLfHKY0fTHZ9x764DWsmqbhTAiclRvi7yt9MMSVwLauV5v8vtU" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Менеджер: локальные сети -->
+                    <div class="manager-card">
+                        <div class="manager-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 9l1-5h16l1 5"/>
+                                <path d="M4 9v11a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9"/>
+                                <line x1="9" y1="21" x2="9" y2="13"/>
+                                <line x1="15" y1="21" x2="15" y2="13"/>
+                                <path d="M3 9h18"/>
+                            </svg>
+                        </div>
+                        <div class="manager-info">
+                            <span class="manager-role">КАМ · Локальные сети</span>
+                            <span class="manager-name">Алексей Прохоров</span>
+                            <a class="manager-phone" href="tel:+78633075100">+7 (863) 307-51-00</a>
+                        </div>
+                        <div class="manager-msgr">
+                            <a href="tel:+78633075100" class="manager-msg manager-msg-call" aria-label="Позвонить — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                            <a href="https://wa.me/qr/C2JVX5JW4XMDB1" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            </a>
+                            <a href="https://max.ru/u/f9LHodD0cOJkQmUqnhtIszxzC8oaIPbF7ijOfd_rXKlt3sC0m42TwYi5m-Q" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Менеджер: опт -->
+                    <div class="manager-card">
+                        <div class="manager-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <div class="manager-info">
+                            <span class="manager-role">Менеджер по опту</span>
+                            <span class="manager-name">Алексей Костенко</span>
+                            <a class="manager-phone" href="tel:+79525724242">+7 (952) 572-42-42</a>
+                        </div>
+                        <div class="manager-msgr">
+                            <a href="tel:+79525724242" class="manager-msg manager-msg-call" aria-label="Позвонить — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                            <a href="https://wa.me/qr/76TBGZIV3UA5P1?s=v" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            </a>
+                            <a href="https://max.ru/u/f9LHodD0cOL24IU3ByCcNIDAhfiU9kh5nyHYK57KBcOzwm6t91jkSeiw4R8" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    </div><!-- /managers-list -->
+                </div>
+            <!-- Форма скрыта: раскомментируйте блок и уберите contacts-grid--no-form -->
+            <!--
+            <div class="contact-form anim-right">
+                <h3>Оставить заявку</h3>
+                <p class="form-subtitle">Заполните форму — мы свяжемся с вами в течение рабочего дня</p>
+                <div class="form-success" id="formSuccess">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                    Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время.
+                </div>
+                <div class="form-error-banner" id="formErrorBanner" role="alert"></div>
+                <form id="contactForm" method="POST" action="https://formsubmit.co/3100347@mail.ru" novalidate>
+                    <input type="text" name="_honey" style="display:none" aria-hidden="true" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-group">
+                        <label for="f-name">Ваше имя <span class="req">*</span></label>
+                        <input type="text" id="f-name" name="name" placeholder="Иван Иванов" required autocomplete="name">
+                        <div class="form-error-msg" id="err-name" role="alert" aria-live="polite">Введите имя (минимум 2 символа)</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-phone">Телефон <span class="req">*</span></label>
+                        <input type="tel" id="f-phone" name="phone" placeholder="(___) ___-__-__" required autocomplete="tel">
+                        <div class="form-error-msg" id="err-phone" role="alert" aria-live="polite">Введите корректный номер телефона</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-email">E-mail</label>
+                        <input type="email" id="f-email" name="email" placeholder="example@mail.ru" autocomplete="email">
+                        <div class="form-error-msg" id="err-email" role="alert" aria-live="polite">Введите корректный e-mail</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-message">Сообщение</label>
+                        <textarea id="f-message" name="message" placeholder="Расскажите о вашем предложении..."></textarea>
+                    </div>
+                    <button type="submit" class="form-btn">Отправить заявку</button>
+                    <div class="form-consent">
+                        <label class="consent-label">
+                            <input type="checkbox" id="f-consent" name="consent" required>
+                            <span class="consent-checkmark"></span>
+                            <span class="consent-text">Я даю согласие на обработку персональных данных в соответствии с <a href="#" onclick="openLegal('privacy');return false;">Политикой конфиденциальности</a> и <a href="#" onclick="openLegal('consent');return false;">Согласием на обработку</a></span>
+                        </label>
+                        <div class="form-error-msg" id="err-consent" role="alert" aria-live="polite">Необходимо дать согласие на обработку данных</div>
+                    </div>
+                </form>
+            </div>
+            -->
+        </div>
+    </div>
+</section>
+
+</main>
+
+<noscript>
+    <div style="padding:20px;background:#fff3cd;text-align:center;font-size:14px;color:#664d03;">
+        Для работы формы обратной связи включите JavaScript. Позвоните:
+        <a href="tel:+78633075100" style="color:#0F6FA8;font-weight:700;">+7 (863) 307-51-00</a> или напишите:
+        <a href="mailto:3100347@mail.ru" style="color:#0F6FA8;font-weight:700;">3100347@mail.ru</a>
+    </div>
+</noscript>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-tagline">Дистрибуция и логистика продуктов питания с 1991 года</div>
+        <div class="footer-contacts">
+            <a href="tel:+78633075100">+7 (863) 307-51-00</a>
+            <span class="sep">|</span>
+            <a href="mailto:3100347@mail.ru">3100347@mail.ru</a>
+            <span class="sep">|</span>
+            <a href="https://yandex.ru/maps/-/CXw55EIG" target="_blank" rel="noopener noreferrer" title="Открыть на Яндекс.Картах">г. Ростов-на-Дону, ул. Таганрогская, 181</a>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-legal-links">
+            <a href="#" onclick="openLegal('privacy');return false;">Политика обработки данных</a>
+            <span class="dot">·</span>
+            <!-- Согласие скрыто вместе с формой
+            <a href="#" onclick="openLegal('consent');return false;">Согласие</a>
+            <span class="dot">·</span>
+            -->
+            <a href="#" onclick="openLegal('order');return false;">Приказ</a>
+            <span class="dot">·</span>
+            <a href="#" onclick="openLegal('requisites');return false;">Реквизиты</a>
+            <span class="dot">·</span>
+            <a href="#" onclick="openLegal('cookie');return false;">Cookie</a>
+        </div>
+        <div class="footer-copy">© <span id="copyrightYear">2026</span> ООО «ОПТСЕРВИС» · ИНН 6154152808 · КПП 615401001. Все права защищены.</div>
+        <div class="footer-disclaimer">Все логотипы и товарные знаки являются собственностью их законных правообладателей и размещены исключительно в информационных целях — для ознакомления с ассортиментом продукции и географией поставок.</div>
+        <div class="footer-dev">Разработка: <a href="mailto:energiekost.code@mail.ru">energiekost.code@mail.ru</a></div>
+    </div>
+</footer>
+
+<!-- Legal modal -->
+<div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" aria-hidden="true" onclick="if(event.target===this)closeLegal()">
+    <div class="legal-modal-box">
+        <button type="button" class="legal-modal-close" onclick="closeLegal()" aria-label="Закрыть">&times;</button>
+        <div class="legal-modal-body" id="legalModalBody">
+        </div>
+    </div>
+</div>
+
+<!-- Cookie banner -->
+<div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner-text">Cookie нужны для работы сайта и обезличенной аналитики. Отключить — в браузере, подробнее в <a href="#" onclick="openLegal('cookie');return false;">политике cookie</a>.</div>
+    <button type="button" class="cookie-banner-btn" onclick="acceptCookies()">Принять</button>
+</div>
+
+<!-- Плавающий виджет связи: панель .float-panel + кнопка .float-toggle
+     (стили — в style.css, логика — в ui.js) -->
+<div class="float-messengers" id="floatMessengers">
+    <div class="float-panel" id="floatPanel">
+        <div class="float-managers">
+            <div class="float-managers-title">Наши менеджеры</div>
+
+            <div class="float-manager float-manager-main">
+                <div class="float-manager-info">
+                    <span class="float-manager-role">Общий / городской</span>
+                    <a class="float-manager-phone" href="tel:+78633075100">+7 (863) 307-51-00</a>
+                </div>
+                <div class="float-manager-msgr">
+                    <a href="tel:+78633075100" class="manager-msg manager-msg-call" aria-label="Позвонить по общему номеру">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="float-manager">
+                <div class="float-manager-info">
+                    <span class="float-manager-role">Начальник отдела</span>
+                    <span class="float-manager-name">Александр Клименко</span>
+                    <a class="float-manager-phone" href="tel:+79885473876">+7 (988) 547-38-76</a>
+                </div>
+                <div class="float-manager-msgr">
+                    <a href="tel:+79885473876" class="manager-msg manager-msg-call" aria-label="Позвонить — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                    <a href="https://wa.me/qr/SKJ65VAGOY22J1" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    </a>
+                    <a href="https://max.ru/u/f9LHodD0cOLfHKY0fTHZ9x764DWsmqbhTAiclRvi7yt9MMSVwLauV5v8vtU" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Александр Клименко, начальник отдела"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="float-manager">
+                <div class="float-manager-info">
+                    <span class="float-manager-role">КАМ · Локальные сети</span>
+                    <span class="float-manager-name">Алексей Прохоров</span>
+                    <a class="float-manager-phone" href="tel:+78633075100">+7 (863) 307-51-00</a>
+                </div>
+                <div class="float-manager-msgr">
+                    <a href="tel:+78633075100" class="manager-msg manager-msg-call" aria-label="Позвонить — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                    <a href="https://wa.me/qr/C2JVX5JW4XMDB1" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    </a>
+                    <a href="https://max.ru/u/f9LHodD0cOJkQmUqnhtIszxzC8oaIPbF7ijOfd_rXKlt3sC0m42TwYi5m-Q" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Алексей Прохоров, локальные сети"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="float-manager">
+                <div class="float-manager-info">
+                    <span class="float-manager-role">Менеджер по опту</span>
+                    <span class="float-manager-name">Алексей Костенко</span>
+                    <a class="float-manager-phone" href="tel:+79525724242">+7 (952) 572-42-42</a>
+                </div>
+                <div class="float-manager-msgr">
+                    <a href="tel:+79525724242" class="manager-msg manager-msg-call" aria-label="Позвонить — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+                    <a href="https://wa.me/qr/76TBGZIV3UA5P1?s=v" class="manager-msg manager-msg-wa" target="_blank" rel="noopener" aria-label="WhatsApp — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    </a>
+                    <a href="https://max.ru/u/f9LHodD0cOL24IU3ByCcNIDAhfiU9kh5nyHYK57KBcOzwm6t91jkSeiw4R8" class="manager-msg manager-msg-max" target="_blank" rel="noopener" aria-label="MAX — Алексей Костенко, менеджер по опту"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor"/><path d="M6 17V7h2.6l3.4 5.5L15.4 7H18v10h-2.3v-5.9L12 16.6l-3.7-5.5V17H6Z" fill="#ffffff"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Кнопка виджета: открывает и закрывает панель связи с менеджерами -->
+    <button type="button" class="float-toggle" id="floatToggle" aria-label="Связаться с нами" aria-expanded="false" aria-controls="floatPanel">
+        <svg class="float-toggle-icon float-toggle-icon--chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        <svg class="float-toggle-icon float-toggle-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+        </svg>
+    </button>
+</div>
+
+<script src="js/ui.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/partners.js" defer></script>
+<script src="js/lazy.js" defer></script>
+
+</body>
+</html>
